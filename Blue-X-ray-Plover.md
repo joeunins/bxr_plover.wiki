@@ -1,4 +1,4 @@
-==Blue X-ray Plover==
+== Blue X-ray Plover ==
 ------------------
 
 <a href='#move'>이 글을 눌러보세요.</a>
